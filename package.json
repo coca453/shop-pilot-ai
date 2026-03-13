@@ -1,0 +1,14 @@
+{
+  "name": "shopilot-ai",
+  "private": true,
+  "packageManager": "pnpm@9",
+  "scripts": {
+    "dev:web": "pnpm -C apps/web dev",
+    "dev:api": "pnpm -C services/api dev",
+    "dev:ai": "pnpm -C services/ai-service dev",
+    "dev": "pnpm -r --parallel dev",
+    "lint": "pnpm -r lint",
+    "format": "pnpm -r format"
+  }
+}
+
