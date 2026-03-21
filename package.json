@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "shopilot-ai",
   "private": true,
   "packageManager": "pnpm@10.17.1",
@@ -11,5 +11,3 @@
     "format": "pnpm -r format"
   }
 }
-
-
