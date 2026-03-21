@@ -66,7 +66,7 @@ Tecnologías clave:
 - Commits: atómicos, mensajes claros.
 - PR: un issue por PR.
 
-## 4) Skills disponibles (instalados en `.codex/skills`)
+## 4) Skills disponibles (instalados en `skills`)
 
 | Skill | Qué hace | Dónde usarlo |
 |------|----------|--------------|
@@ -84,24 +84,24 @@ Tecnologías clave:
 
 Notas:
 
-- Cada skill vive en `.codex/skills/<skill>/SKILL.md` y puede incluir convenciones adicionales.
+- Cada skill vive en `skills/<skill>/SKILL.md` y puede incluir convenciones adicionales.
 - Algunos skills (por ejemplo React Best Practices) también traen `AGENTS.md` propio dentro de su carpeta. En ese caso, tratarlos como guía normativa para ese dominio.
 
 ### Available skills (detalle + archivos)
 
 | Skill | Usar cuando… | Archivo |
 |------|--------------|---------|
-| `vercel-react-best-practices` | performance React/Next, evitar waterfalls, refactors en componentes | `.codex/skills/vercel-react-best-practices/SKILL.md` |
-| `web-design-guidelines` | revisión UX/a11y, auditoría de interfaz, accesibilidad | `.codex/skills/web-design-guidelines/SKILL.md` |
-| `frontend-design` | pantallas nuevas, “polish” visual, layout/motion | `.codex/skills/frontend-design/SKILL.md` |
-| `tailwind-design-system` | normalizar estilos, crear primitives, consistencia visual | `.codex/skills/tailwind-design-system/SKILL.md` |
-| `nodejs-backend-patterns` | definir arquitectura API, módulos, boundaries | `.codex/skills/nodejs-backend-patterns/SKILL.md` |
-| `nodejs-best-practices` | validación, seguridad, observabilidad, hardening | `.codex/skills/nodejs-best-practices/SKILL.md` |
-| `fastapi-python` | endpoints FastAPI, Pydantic models, dependency injection | `.codex/skills/fastapi-python/SKILL.md` |
-| `test-driven-development` | empezar un cambio por tests, asegurar regresiones | `.codex/skills/test-driven-development/SKILL.md` |
-| `git-commit` | preparar commits, mensajes, staging | `.codex/skills/git-commit/SKILL.md` |
-| `github-issues` | descomponer trabajo, definir AC, actualizar issues | `.codex/skills/github-issues/SKILL.md` |
-| `gh-cli` | operar con GitHub desde terminal (issues/PR) | `.codex/skills/gh-cli/SKILL.md` |
+| `vercel-react-best-practices` | performance React/Next, evitar waterfalls, refactors en componentes | `skills/vercel-react-best-practices/SKILL.md` |
+| `web-design-guidelines` | revisión UX/a11y, auditoría de interfaz, accesibilidad | `skills/web-design-guidelines/SKILL.md` |
+| `frontend-design` | pantallas nuevas, “polish” visual, layout/motion | `skills/frontend-design/SKILL.md` |
+| `tailwind-design-system` | normalizar estilos, crear primitives, consistencia visual | `skills/tailwind-design-system/SKILL.md` |
+| `nodejs-backend-patterns` | definir arquitectura API, módulos, boundaries | `skills/nodejs-backend-patterns/SKILL.md` |
+| `nodejs-best-practices` | validación, seguridad, observabilidad, hardening | `skills/nodejs-best-practices/SKILL.md` |
+| `fastapi-python` | endpoints FastAPI, Pydantic models, dependency injection | `skills/fastapi-python/SKILL.md` |
+| `test-driven-development` | empezar un cambio por tests, asegurar regresiones | `skills/test-driven-development/SKILL.md` |
+| `git-commit` | preparar commits, mensajes, staging | `skills/git-commit/SKILL.md` |
+| `github-issues` | descomponer trabajo, definir AC, actualizar issues | `skills/github-issues/SKILL.md` |
+| `gh-cli` | operar con GitHub desde terminal (issues/PR) | `skills/gh-cli/SKILL.md` |
 
 ## 4.1) Skill routing (estilo Prowler)
 
