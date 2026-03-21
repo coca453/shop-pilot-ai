@@ -1,6 +1,6 @@
 # Issues index
 
-Canonical local issue list: `docs/issues.md`
+Canonical local issue list: [`docs/issues.md`](docs/issues.md)
 
 Agent workflow:
 
@@ -8,5 +8,4 @@ Agent workflow:
 - Verify the current git branch matches the issue number (recommended: `issue-<number>-<short-slug>`).
 - Keep commits/PRs scoped to that issue.
 
-If the GitHub issue list changes, update `docs/issues.md` to keep the repo in sync.
-
+If the GitHub issue list changes, regenerate `docs/issues.md` to keep the repo in sync.
