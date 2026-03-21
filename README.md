@@ -74,3 +74,7 @@ pip install -r services/ai-service/requirements.txt
 
 - `Failed to load PostCSS config`: verificar que `package.json` (root) no tenga BOM (UTF-8 con firma) y reiniciar Vite.
 - Puertos ocupados: cambiar `PORT` (API/AI service) o parar el proceso que lo usa.
+
+## Supabase setup
+
+Ver docs/supabase.md para el setup mínimo (URL/keys + provider email/password).
