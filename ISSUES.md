@@ -1,4 +1,4 @@
-﻿# Issues index
+# Issues index
 
 Canonical local issue list: [`docs/issues.md`](docs/issues.md)
 
