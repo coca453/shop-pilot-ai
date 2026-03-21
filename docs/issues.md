@@ -1,10 +1,10 @@
 ﻿# Issues (shop-pilot-ai)
 
-Generado: 2026-03-20
+Generado: 2026-03-21
 
 - Total: 54
-- Open: 53
-- Closed: 1
+- Open: 49
+- Closed: 5
 
 | Issue | Título | Estado | Labels | Assignees | Closed | URL |
 |---|---|---|---|---|---|---|
@@ -18,10 +18,10 @@ Generado: 2026-03-20
 | #8 | EPIC: Database | OPEN | enhancement, database, priority:high |  |  | https://github.com/coca453/shop-pilot-ai/issues/8 |
 | #9 | EPIC: Developer experience | OPEN | enhancement, infra, priority:medium |  |  | https://github.com/coca453/shop-pilot-ai/issues/9 |
 | #10 | Setup monorepo structure | CLOSED | enhancement, frontend, backend, ai, infra, priority:high | coca453 | 2026-03-13 | https://github.com/coca453/shop-pilot-ai/issues/10 |
-| #11 | Configure web app with React + Vite + TypeScript + Tailwind | OPEN | enhancement, frontend, infra, priority:high |  |  | https://github.com/coca453/shop-pilot-ai/issues/11 |
-| #12 | Configure API with Node.js + TypeScript | OPEN | enhancement, backend, infra, priority:high |  |  | https://github.com/coca453/shop-pilot-ai/issues/12 |
-| #13 | Configure AI service with Python + FastAPI | OPEN | enhancement, ai, infra, priority:high |  |  | https://github.com/coca453/shop-pilot-ai/issues/13 |
-| #14 | Add shared environment example files | OPEN | enhancement, infra, priority:medium |  |  | https://github.com/coca453/shop-pilot-ai/issues/14 |
+| #11 | Configure web app with React + Vite + TypeScript + Tailwind | CLOSED | enhancement, frontend, infra, priority:high |  | 2026-03-21 | https://github.com/coca453/shop-pilot-ai/issues/11 |
+| #12 | Configure API with Node.js + TypeScript | CLOSED | enhancement, backend, infra, priority:high |  | 2026-03-21 | https://github.com/coca453/shop-pilot-ai/issues/12 |
+| #13 | Configure AI service with Python + FastAPI | CLOSED | enhancement, ai, infra, priority:high |  | 2026-03-21 | https://github.com/coca453/shop-pilot-ai/issues/13 |
+| #14 | Add shared environment example files | CLOSED | enhancement, infra, priority:medium |  | 2026-03-21 | https://github.com/coca453/shop-pilot-ai/issues/14 |
 | #15 | Write initial README with local setup steps | OPEN | documentation, enhancement, infra, priority:medium |  |  | https://github.com/coca453/shop-pilot-ai/issues/15 |
 | #16 | Create Supabase project configuration | OPEN | enhancement, infra, database, priority:high |  |  | https://github.com/coca453/shop-pilot-ai/issues/16 |
 | #17 | Implement signup flow | OPEN | enhancement, frontend, backend, database, priority:high |  |  | https://github.com/coca453/shop-pilot-ai/issues/17 |
